@@ -1,0 +1,1 @@
+Describe a change in plain English → see the full blast radius instantly. Every dependency, every downstream file, ranked by risk. "Renaming this function affects 47 files. Here are the 3 that will break."

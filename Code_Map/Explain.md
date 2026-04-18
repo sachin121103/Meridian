@@ -1,0 +1,1 @@
+Turns a repo into a visual graph of components, dependencies, and data flow.
